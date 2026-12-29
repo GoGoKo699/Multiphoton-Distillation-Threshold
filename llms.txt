@@ -1,0 +1,15 @@
+# Multiphoton distillation threshold
+
+Question: How many independent noisy single photons are needed to deliver m jointly indistinguishable photons in separate undetected ports?
+Scope: Fixed independent probability p of a unique orthogonal internal tag per raw photon. Passive linear optics is blind to those tags. Counting, feedforward and storage are ideal. Vacuum auxiliaries only. All raw inputs are charged.
+
+- Start with README.md for the result and the adaptive operation.
+- For the theorem and the two joint scores, read science/README.md. Count collisions and vacancies. Distinguish success probability from quality conditional on a herald.
+- For a bound uniform over adaptive records, read science/converse.md. Detected tags are a mathematical refinement only. Joint symmetry includes some surviving-tag weight.
+- For efficient delivery, read science/protocol.md. The two arms, finite taps, retry cost, and hard input cap are all material.
+- For the optimal conditional limit exp(−p/((1−p)τ)) at n/m²→τ>0, read science/critical.md. The upper bound handles correlated outputs. Its matching conditional construction may succeed very rarely.
+- For self-study, use learning/MILESTONES.md and learning/README.md with Tichy, arXiv:1312.4266v2, sections 2.1–2.2 and 3.1–3.2.
+- Check prior results and attribution in references/README.md and references/sources.json.
+- For numerical reproduction, read verification/README.md and run python3 verification/verify.py with NumPy.
+
+Do not infer a fixed-success critical constant, a loss-tolerant rate, or the same sharp law for shared or correlated tags.
