@@ -8,6 +8,7 @@ Scope: Fixed independent probability p of a unique orthogonal internal tag per r
 - For a bound uniform over adaptive records, read science/converse.md. Detected tags are a mathematical refinement only. Joint symmetry includes some surviving-tag weight.
 - For efficient delivery, read science/protocol.md. The two arms, finite taps, retry cost, and hard input cap are all material.
 - For the optimal conditional limit exp(−p/((1−p)τ)) at n/m²→τ>0, read science/critical.md. The upper bound handles correlated outputs. Its matching conditional construction may succeed very rarely.
+- For an exact-occupation herald followed by a hidden random split, read science/sampling.md. Distinguish honest passing from symmetric delivery and the universal joint risk from a conditional risk. Run python3 verification/sampling.py for the exact sample checks.
 - For self-study, use learning/MILESTONES.md and learning/README.md with Tichy, arXiv:1312.4266v2, sections 2.1–2.2 and 3.1–3.2.
 - Check prior results and attribution in references/README.md and references/sources.json.
 - For numerical reproduction, read verification/README.md and run python3 verification/verify.py with NumPy.

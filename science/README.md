@@ -38,6 +38,10 @@ Take $`m\to\infty`$ with $`n\ge m`$. Write $`r=p/(1-p)`$. Let $`F^*`$ be the sup
 
 Consequently, $`h\to1`$ and $`F\to1`$ are achievable together **if and only if** $`n/m^2\to\infty`$. The same statement holds with $`G`$. The theorem places no success-rate guarantee on the optimal critical curve.
 
+## If a random subset is tested
+
+The [hidden verification sample](sampling.md) asks for exact occupation on a herald. The number offered now includes the tested photons. The proof gives the cost of an honest pass and of a pass with a symmetric remainder, including the regime where those costs separate.
+
 ## Proof route and interpretation
 
 - [A surviving tag](converse.md) gives a finite bound valid for every adaptive record. Marking one of the photons that could have survived counts the resource shared across ports.
