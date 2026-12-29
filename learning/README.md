@@ -8,7 +8,7 @@ The educational anchor is Malte C. Tichy, [*Interference of Identical Particles 
 
 Tichy's Eq. (13) carries a temporal label $`t_k`$ unchanged while mixing spatial ports $`j`$. Use $`g`$ or a private tag $`b_i`$ for that label here. In Eqs. (14)–(16) the second packet has parallel and orthogonal components. Our source instead makes an independent classical draw for each photon. A faulty photon is completely orthogonal to every other packet.
 
-In `3.2 the input and output occupation lists specify transition probabilities. Our occupied inputs all have one photon. Each input gets a **column** of spatial amplitudes, with outputs indexing rows. A detector record fixes only part of the output list, so the remaining object is a vector. The same normalization that gives a factor $`\sqrt{j!}`$ for $`j`$ identical photons in one mode will enter the [group protocol](../science/critical.md).
+In Section 3.2 the input and output occupation lists specify transition probabilities. Our occupied inputs all have one photon. Each input gets a **column** of spatial amplitudes, with outputs indexing rows. A detector record fixes only part of the output list, so the remaining object is a vector. The same normalization that gives a factor $`\sqrt{j!}`$ for $`j`$ identical photons in one mode will enter the [group protocol](../science/critical.md).
 
 ## Work through one herald
 

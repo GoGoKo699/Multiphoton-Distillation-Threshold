@@ -4,12 +4,12 @@ The first ten milestones build the optical language and the operational question
 
 ## Background and preliminaries
 
-- **M01. What can a beam splitter touch?** Start with Tichy `2.2.1. Separate the port label from the wave packet that follows it unchanged. This identifies the access restriction in the [model](../science/README.md).
-- **M02. Why can photons bunch?** From M01 and Tichy `2.1, add the two amplitudes for a split outcome. Their cancellation for a matched pair explains the first step of [pair recovery](../science/protocol.md).
-- **M03. What happens to an orthogonal packet?** From M02 and Tichy `2.2.1, distinguish adding probabilities for disjoint final modes from adding interfering amplitudes. Obtain the one-half bunching rule used by the [pair table](../science/protocol.md).
+- **M01. What can a beam splitter touch?** Start with Tichy Section 2.2.1. Separate the port label from the wave packet that follows it unchanged. This identifies the access restriction in the [model](../science/README.md).
+- **M02. Why can photons bunch?** From M01 and Tichy Section 2.1, add the two amplitudes for a split outcome. Their cancellation for a matched pair explains the first step of [pair recovery](../science/protocol.md).
+- **M03. What happens to an orthogonal packet?** From M02 and Tichy Section 2.2.1, distinguish adding probabilities for disjoint final modes from adding interfering amplitudes. Obtain the one-half bunching rule used by the [pair table](../science/protocol.md).
 - **M04. Why give every fault a different label?** From M03, trace the overlap of two faulty inputs. Even two faults are distinguishable from one another. This fixes the [source law](../science/README.md) and the role of independent draws.
-- **M05. How do many inputs propagate?** From M01 and Tichy ``3.1–3.2, translate a single-particle transformation into a product of transformed creation operators. Recognize one spatial column per input in the [record calculation](../science/converse.md).
-- **M06. Where do bunching factorials enter?** From M05 and Tichy `3.2.2, normalize repeated occupation in one mode. Compare the factorial for identical photons to the unit factor for each tag in [group bunching](../science/critical.md).
+- **M05. How do many inputs propagate?** From M01 and Tichy Sections 3.1–3.2, translate a single-particle transformation into a product of transformed creation operators. Recognize one spatial column per input in the [record calculation](../science/converse.md).
+- **M06. Where do bunching factorials enter?** From M05 and Tichy Section 3.2.2, normalize repeated occupation in one mode. Compare the factorial for identical photons to the unit factor for each tag in [group bunching](../science/critical.md).
 - **M07. What remains after an unresolved count?** From M03–M06, separate orthogonal hidden counts when tracing the detectors and retain coherence among indistinguishable paths. This prepares the [sector weights](../science/converse.md).
 - **M08. What makes the entire set useful?** From M04 and M07, connect exchange overlap to the symmetric projector on internal slots. Distinguish the good-mode weight from the [joint symmetry score](../science/README.md).
 - **M09. When does a photon count as supplied?** From M07–M08, separate a successful record leaving photons available from one obtained by destroying the requested outputs. Explain why [occupancy enters the score](../science/README.md).
