@@ -1,0 +1,72 @@
+[
+  {
+    "id": "Tichy",
+    "author": "Malte C. Tichy",
+    "title": "Interference of Identical Particles from Entanglement to Boson-Sampling",
+    "url": "https://arxiv.org/pdf/1312.4266v2",
+    "scope": "Sections 2.1–2.2 and 3.1–3.2, educational anchor"
+  },
+  {
+    "id": "Marshall",
+    "author": "Jeffrey Marshall",
+    "title": "Distillation of Indistinguishable Photons",
+    "url": "https://arxiv.org/abs/2203.15197",
+    "scope": "Small optical distillation circuits and repetition"
+  },
+  {
+    "id": "Saied",
+    "author": "Jason Saied, Jeffrey Marshall, Namit Anand, Eleanor G. Rieffel",
+    "title": "General protocols for the efficient distillation of indistinguishable photons",
+    "url": "https://arxiv.org/html/2404.14217v4",
+    "scope": "Eq. II.11, Theorems III.2, III.4, III.5, III.9"
+  },
+  {
+    "id": "Somhorst",
+    "author": "F. H. B. Somhorst et al.",
+    "title": "Below-threshold error reduction in single photons through photon distillation",
+    "url": "https://arxiv.org/html/2601.05947v1",
+    "scope": "Appendix B, Theorem 1, Eq. (10)"
+  },
+  {
+    "id": "Bartolucci",
+    "author": "Sara Bartolucci et al.",
+    "title": "Creation of Entangled Photonic States Using Linear Optics",
+    "url": "https://arxiv.org/pdf/2106.13825",
+    "scope": "Section V, adaptive photon subtraction"
+  },
+  {
+    "id": "Childs",
+    "author": "Andrew M. Childs et al.",
+    "title": "Streaming quantum state purification",
+    "url": "https://arxiv.org/abs/2309.16387v4",
+    "scope": "Recursive symmetric projection"
+  },
+  {
+    "id": "Grier",
+    "author": "Daniel Grier, Debbie Leung, Zhi Li, Hakop Pashayan, Luke Schaeffer",
+    "title": "Streaming quantum state purification for general mixed states",
+    "url": "https://arxiv.org/html/2503.22644v1",
+    "scope": "Section 2, equations (3)–(8)"
+  },
+  {
+    "id": "yield",
+    "author": "Ruge Lin",
+    "title": "Photon Distillation Yield Limits",
+    "url": "https://github.com/GoGoKo699/Photon-Distillation-Yield-Limits/tree/fe017c578b3f9451195a5acf9d18090539e9a2ae",
+    "scope": "science/THEOREM.md and science/FINITE_ERROR_CROSSOVER.md"
+  },
+  {
+    "id": "symmetry",
+    "author": "Ruge Lin",
+    "title": "Photon Indistinguishability Certification",
+    "url": "https://github.com/GoGoKo699/Photon-Indistinguishability-Certification/blob/d0095607af4265fb59e0c7d7795cf6cf082370be/science/model.md",
+    "scope": "Internal symmetric weight"
+  },
+  {
+    "id": "tags",
+    "author": "Ruge Lin",
+    "title": "Photonic Swapping Fidelity",
+    "url": "https://github.com/GoGoKo699/Photonic-Swapping-Fidelity/blob/00301839711a66e2706bb481cc0851f1a6752331/science/ancillary-photons.md",
+    "scope": "Private-mode factorization for a tagged signal"
+  }
+]
