@@ -32,3 +32,9 @@ Imagine leaving two good photons in two ports. Removing either photon from $`|1,
 Now suppose the second photon has a private tag. In the one-per-port sector the symmetric target has equal amplitudes for the two possible locations of that tag. The input with a definite tag location has only one half of its squared norm in the symmetric subspace. For many ports the relevant fraction is at most the reciprocal of the port count, even when each tagged photon travels in a spatial superposition. The key step is to keep any collision amplitudes in the denominator.
 
 These two facts let the proof charge a common set of raw photons against all requested ports simultaneously. The [critical regime](../science/critical.md) uses the same missing-port argument for several removals. The adaptive resource law and the resulting bounds are developed here. [Research sources](../references/README.md) distinguish the other ingredients.
+
+## Which six will be checked?
+
+Read Tichy Section 3.7.1 for the ideal Fourier suppression law. In the lossy experiment an unobserved photon might complete an apparently forbidden record. The [six-port decision](https://github.com/GoGoKo699/Photon-Indistinguishability-Certification/blob/022f0b401b1394378e542fb47c4c864d37a47354/science/random-blocks.md#what-to-flag) accounts for those completions.
+
+Consider twelve occupied ports with two private tags in definite positions. Of the 924 choices of six tested ports, 210 miss both tags, 504 include exactly one and 210 include both. A sample with one tag has symmetric weight one sixth. With two distinct tags it has weight one thirtieth. The [sampling argument](../science/sampling.md) bounds both by one sixth and uses the chance of missing every tag to charge the source. The verifier has no access to these tag counts.

@@ -68,5 +68,12 @@
     "title": "Photonic Swapping Fidelity",
     "url": "https://github.com/GoGoKo699/Photonic-Swapping-Fidelity/blob/00301839711a66e2706bb481cc0851f1a6752331/science/ancillary-photons.md",
     "scope": "Private-mode factorization for a tagged signal"
+  },
+  {
+    "id": "holdout",
+    "author": "Ruge Lin",
+    "title": "Certifying photons left untouched",
+    "url": "https://github.com/GoGoKo699/Photon-Indistinguishability-Certification/blob/022f0b401b1394378e542fb47c4c864d37a47354/science/holdout.md",
+    "scope": "Exact joint pass and nonsymmetry risk for a secretly shuffled batch with six-port tests"
   }
 ]

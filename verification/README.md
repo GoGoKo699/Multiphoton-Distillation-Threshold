@@ -23,3 +23,7 @@ m=1000, all-good weight 0.77877644, limit 0.77880078
 - For group sizes 2–8 and three tag rates, enumerate label assignments and propagate the common-mode photons to one flat row. Compare the conditional tagged fraction to the truncated-exponential expression. The printed large-size examples evaluate the expression directly for noise 0.2 and equally many inputs per group as groups.
 
 The small calculations test normalization and particular finite cases. The general reduction of adaptive protocols, the uniform bound over records, convergence of the infinite product and the limiting order all require the [analytical arguments](../science/README.md).
+
+## Hidden sampling
+
+Run `python3 verification/sampling.py` from the repository root. This [standard-library check](sampling.py) enumerates all test sets for every possible tag count at eight, twelve and sixteen ports with six, six and twelve tested respectively. It verifies the no-tag and one-tag identities and computes the symmetric weights exactly. It checks the marked recurrence and its weighted sum on raw inputs and on successful pair extractions at two source error rates. These finite examples complement the [arbitrary-network argument](../science/sampling.md).

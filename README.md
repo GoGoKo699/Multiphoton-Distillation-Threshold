@@ -22,6 +22,12 @@ Interfere pairs on balanced beam splitters. Tap both arms until the first count.
 
 The [adaptive procedure](science/protocol.md) requires ideal counting, lossless storage, switching and vacuum auxiliary ports. The [lower bound](science/converse.md) allows the whole network to depend on earlier counts. It tracks how many input photons could have contributed to any one successful record. No independence of output errors is assumed.
 
+## How many photons should we set aside for testing?
+
+Offer $`M`$ singly occupied ports before a hidden random split. Keep $`m\ge2`$ untouched and test the rest in sixes. With ideal preparation, 90% test transmission and no dark counts, [Photon Indistinguishability Certification](https://github.com/GoGoKo699/Photon-Indistinguishability-Certification/blob/022f0b401b1394378e542fb47c4c864d37a47354/science/holdout.md) bounds the joint probability of passing with a nonsymmetric remainder for **any correlated candidate**. At six kept and six tested the exact worst case is $`5/11`$.
+
+For $`0\lt\delta\le1/2`$ it takes order $`(m/\delta)^2`$ raw photons to deliver with 90% probability while keeping that joint risk at most $`\delta`$. The [resource proof](science/sampling.md) explains when passing alone becomes cheaper than delivering a symmetric remainder.
+
 ## Reading and checks
 
 - [Theorem, assumptions and scores](science/README.md) and [proof of the critical limit](science/critical.md)
@@ -33,6 +39,7 @@ With Python 3.10 or later and NumPy, run from the repository root
 
 ```bash
 python3 verification/verify.py
+python3 verification/sampling.py
 ```
 
 The checks compare optical propagation with the pair and bunching formulas and test the marked vector identity on small networks. They do not establish the asymptotic theorem by themselves.
